@@ -1,0 +1,2126 @@
+[
+  {
+    "id": 1,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "فِهْرِسُ الْكِتَاب",
+    "leximi": "Fihris al-kitāb",
+    "shqip": "Përmbajtja e librit",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 2,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "وَحْدَة",
+    "leximi": "Wahdah",
+    "shqip": "Njësi mësimore",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 3,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "دَرْس",
+    "leximi": "Dars",
+    "shqip": "Mësim",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 4,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "التَّحِيَّةُ وَالتَّعَارُف",
+    "leximi": "At-tahiyyah wa at-ta'āruf",
+    "shqip": "Përshëndetjet dhe njoftimi",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 5,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "فُرْصَةٌ سَعِيدَة",
+    "leximi": "Fursah sa'īdah",
+    "shqip": "Më vjen mirë që të njoha",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 6,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "اِسْم",
+    "leximi": "Ism",
+    "shqip": "Emër",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 7,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "دَوْلَة",
+    "leximi": "Dawlah",
+    "shqip": "Shtet",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 8,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مَدِينَة",
+    "leximi": "Madīnah",
+    "shqip": "Qytet",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 9,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "شَارِع",
+    "leximi": "Shāri'",
+    "shqip": "Rrugë",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 10,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "صَدِيق / صَدِيقَة",
+    "leximi": "Sadīq / Sadīqah",
+    "shqip": "Shok / Shoqe",
+    "kategoria": "Njerëz"
+  },
+  {
+    "id": 11,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "طَالِب / طَالِبَة",
+    "leximi": "Tālib / Tālibah",
+    "shqip": "Nxënës / Studente",
+    "kategoria": "Njerëz"
+  },
+  {
+    "id": 12,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مُعَلِّم / مُعَلِّمَة",
+    "leximi": "Mu'allim / Mu'allimah",
+    "shqip": "Mësues / Mësuese",
+    "kategoria": "Njerëz"
+  },
+  {
+    "id": 13,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "حِوَار",
+    "leximi": "Hiwār",
+    "shqip": "Dialog",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 14,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مُفْرَدَات",
+    "leximi": "Mufradāt",
+    "shqip": "Fjalët kyçe / Fjalor",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 15,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "اِسْتِمَاع",
+    "leximi": "Istimā'",
+    "shqip": "Dëgjim",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 16,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "كَيْفَ حَالُكَ؟",
+    "leximi": "Kayfa hāluka(i)?",
+    "shqip": "Si je?",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 17,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "بِخَيْرٍ الْحَمْدُ لِلَّه",
+    "leximi": "Bi-khayr al-hamdu lillāh",
+    "shqip": "Mirë falë Zotit",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 18,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مِنْ أَيْنَ أَنْتَ / أَنْتِ؟",
+    "leximi": "Min ayna anta / anti?",
+    "shqip": "Prej nga je? (m./f.)",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 19,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "وَأَنَا أَيْضاً",
+    "leximi": "Wa ana aydan",
+    "shqip": "Gjithashtu edhe unë",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 20,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "أَيْنَ تَسْكُنُ؟",
+    "leximi": "Ayna taskunu?",
+    "shqip": "Ku banon?",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 21,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "سَكَنَ / يَسْكُنُ",
+    "leximi": "Sakana / Yaskunu",
+    "shqip": "Banon (jeton)",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 22,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "قَرَأَ / يَقْرَأُ",
+    "leximi": "Qara'a / Yaqra'u",
+    "shqip": "Lexon",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 23,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "كَتَبَ / يَكْتُبُ",
+    "leximi": "Kataba / Yaktubu",
+    "shqip": "Shkruan",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 24,
+    "ligjerata": "001 Ligjërata 1",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "صَبَرَ / يَصْبِرُ",
+    "leximi": "Sabara / Yasbiru",
+    "shqip": "Duron",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 25,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "السَّلَامُ عَلَيْكُمْ / وَعَلَيْكُمُ السَّلَام",
+    "leximi": "As-salāmu 'alaykum / Wa 'alaykum as-salām",
+    "shqip": "Paqja qoftë mbi ju / Dhe mbi ju",
+    "kategoria": "Përshëndetje"
+  },
+  {
+    "id": 26,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مَرْحَباً / أَهْلاً وَسَهْلاً",
+    "leximi": "Marhaban / Ahlan wa sahlan",
+    "shqip": "Përshëndetje / Mirë se erdhe",
+    "kategoria": "Përshëndetje"
+  },
+  {
+    "id": 27,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "صَبَاحُ الْخَيْر / صَبَاحُ النُّور",
+    "leximi": "Sabāh al-khayr / Sabāh an-nūr",
+    "shqip": "Mirëmëngjes",
+    "kategoria": "Përshëndetje"
+  },
+  {
+    "id": 28,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مَسَاءُ الْخَيْر / مَسَاءُ النُّور",
+    "leximi": "Masā' al-khayr / Masā' an-nūr",
+    "shqip": "Mirëdita / Mirëmbrëma",
+    "kategoria": "Përshëndetje"
+  },
+  {
+    "id": 29,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "إِلَى اللِّقَاء / مَعَ السَّلَامَة",
+    "leximi": "Ilā al-liqā' / Ma'a as-salāmah",
+    "shqip": "Mirupafshim / Me shëndet",
+    "kategoria": "Lamtumirë"
+  },
+  {
+    "id": 30,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "لَيْلَةٌ سَعِيدَة / لَيْلَتُكَ أَسْعَد",
+    "leximi": "Laylah sa'īdah / Laylatuka as'ad",
+    "shqip": "Natën e mirë / Edhe nata jote",
+    "kategoria": "Lamtumirë"
+  },
+  {
+    "id": 31,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "أَرَاكَ لَاحِقاً",
+    "leximi": "Arāka lāhiqan",
+    "shqip": "Shihemi më vonë",
+    "kategoria": "Lamtumirë"
+  },
+  {
+    "id": 32,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "عَرِّفْ نَفْسَكَ",
+    "leximi": "Arrif nafsaka",
+    "shqip": "Prezanto veten",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 33,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "نَعَمْ / لَا",
+    "leximi": "Na'am / Lā",
+    "shqip": "Po / Jo",
+    "kategoria": "Pjesëz"
+  },
+  {
+    "id": 34,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "تَمْرِين",
+    "leximi": "Tamrīn",
+    "shqip": "Ushtrim",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 35,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "سُؤَال / جَوَاب",
+    "leximi": "Su'āl / Jawāb",
+    "shqip": "Pyetje / Përgjigje",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 36,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "بَلَد",
+    "leximi": "Balad",
+    "shqip": "Vend / Shtet",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 37,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "لَقَب",
+    "leximi": "Laqab",
+    "shqip": "Mbiemër",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 38,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "الضَّمِيرُ الْمُنْفَصِل",
+    "leximi": "Ad-damīr al-munfasil",
+    "shqip": "Përemri vetor i ndarë",
+    "kategoria": "Gramatikë"
+  },
+  {
+    "id": 39,
+    "ligjerata": "002 Ligjërata 2",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "الضَّمِيرُ الْمُتَّصِل",
+    "leximi": "Ad-damīr al-muttasil",
+    "shqip": "Përemri pronor i ngjitur",
+    "kategoria": "Gramatikë"
+  },
+  {
+    "id": 40,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "الْمُفْرَد / الْمُثَنَّى / الْجَمْع",
+    "leximi": "Al-mufrad / Al-muthannā / Al-jam'",
+    "shqip": "Njëjës / Dys / Shumës",
+    "kategoria": "Gramatikë"
+  },
+  {
+    "id": 41,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "الْبُلْدَانُ وَالْجِنْسِيَّات",
+    "leximi": "Al-buldān wa al-jinsiyyāt",
+    "shqip": "Shtetet dhe kombësitë",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 42,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "الْوَاجِبُ الْمَنْزِلِيّ",
+    "leximi": "Al-wājib al-manzilī",
+    "shqip": "Detyra e shtëpisë",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 43,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "لُغَة",
+    "leximi": "Lughah",
+    "shqip": "Gjuhë",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 44,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "جِنْسِيَّة",
+    "leximi": "Jinsiyyah",
+    "shqip": "Kombësi",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 45,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "عَاصِمَة",
+    "leximi": "Āsimah",
+    "shqip": "Kryeqytet",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 46,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "صَفّ",
+    "leximi": "Saff",
+    "shqip": "Klasë",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 47,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مَا جِنْسِيَّتُكَ؟",
+    "leximi": "Mā jinsiyyatuka(i)?",
+    "shqip": "Çfarë kombësie ke?",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 48,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مُهَنْدِس",
+    "leximi": "Muhandis",
+    "shqip": "Inxhinier",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 49,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "طَبِيب",
+    "leximi": "Tabīb",
+    "shqip": "Doktor / Mjek",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 50,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مُصْحَف",
+    "leximi": "Mushaf",
+    "shqip": "Mus'haf (Kuran i shtypur)",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 51,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "وَلَد",
+    "leximi": "Walad",
+    "shqip": "Fëmijë / Djalë",
+    "kategoria": "Njerëz"
+  },
+  {
+    "id": 52,
+    "ligjerata": "003 Ligjërata 3",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "سَاعَة",
+    "leximi": "Sā'ah",
+    "shqip": "Orë",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 53,
+    "ligjerata": "004 Ligjërata 4",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "الْمُذَكَّر / الْمُؤَنَّث",
+    "leximi": "Al-mudhakkar / Al-mu'annath",
+    "shqip": "Gjini mashkullore / femërore",
+    "kategoria": "Gramatikë"
+  },
+  {
+    "id": 54,
+    "ligjerata": "004 Ligjërata 4",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "صَحّ / خَطَأ",
+    "leximi": "Sahh / Khata'",
+    "shqip": "E saktë / E gabuar",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 55,
+    "ligjerata": "004 Ligjërata 4",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "عِيدُ الْفِطْر",
+    "leximi": "Īd al-Fitr",
+    "shqip": "Bajrami i Ramazanit",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 56,
+    "ligjerata": "004 Ligjërata 4",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "شَرِكَة",
+    "leximi": "Sharikah",
+    "shqip": "Kompani",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 57,
+    "ligjerata": "004 Ligjërata 4",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "يَد (مثنى: يَدَانِ)",
+    "leximi": "Yad (Yadāni)",
+    "shqip": "Dorë (Dy duar)",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 58,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مَا لُغَتُكَ؟",
+    "leximi": "Mā lughatuka(i)?",
+    "shqip": "Cila është gjuha jote?",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 59,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "تَكَلَّمَ / يَتَكَلَّمُ",
+    "leximi": "Takallama / Yatakallamu",
+    "shqip": "Flet",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 60,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "أَتَكَلَّمُ قَلِيلاً مِنَ الْعَرَبِيَّة",
+    "leximi": "Atakallamu qalīlan min al-'arabiyyah",
+    "shqip": "Flas pak arabisht",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 61,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مَاذَا يَعْمَلُ؟",
+    "leximi": "Mādhā ya'malu?",
+    "shqip": "Çfarë punon (ai)?",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 62,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مُدِيرُ شَرِكَة",
+    "leximi": "Mudīr sharikah",
+    "shqip": "Drejtor kompanie",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 63,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "مُنْشِد",
+    "leximi": "Munshid",
+    "shqip": "Këngëtar ilahish",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 64,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "شَخْصِيَّةٌ مَشْهُورَة",
+    "leximi": "Shakhsiyyah mashhūrah",
+    "shqip": "Personalitet i njohur",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 65,
+    "ligjerata": "005 Ligjërata 5",
+    "njesia": "Njësia 1: التحية والتعارف",
+    "arabisht": "اِمْلَأِ الْفَرَاغَات",
+    "leximi": "Imla' al-farāghāt",
+    "shqip": "Plotëso zbrazëtirat",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 66,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "الدِّرَاسَة",
+    "leximi": "Ad-dirāsah",
+    "shqip": "Studimi / Shkollimi",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 67,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "أُسْتَاذ (ج: أَسَاتِذَة)",
+    "leximi": "Ustādh (Asātidhah)",
+    "shqip": "Profesor (Profesorë)",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 68,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مِبْرَاة (ج: مَبَارِي)",
+    "leximi": "Mibrāh (Mabārī)",
+    "shqip": "Mprehëse lapsi",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 69,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "سَبُّورَة (ج: سَبُّورَات)",
+    "leximi": "Sabbūrah (Sabbūrāt)",
+    "shqip": "Tabelë",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 70,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "طَاوِلَة (ج: طَاوِلَات)",
+    "leximi": "Tāwilah (Tāwilāt)",
+    "shqip": "Tavolinë",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 71,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُرْسِيّ (ج: كَرَاسِيّ)",
+    "leximi": "Kursī (Karāsī)",
+    "shqip": "Karrige",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 72,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَقْعَد (ج: مَقَاعِد)",
+    "leximi": "Maq'ad (Maqā'id)",
+    "shqip": "Ulëse / Bankë",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 73,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "حَقِيبَة (ج: حَقَائِب)",
+    "leximi": "Haqībah (Haqā'ib)",
+    "shqip": "Çantë",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 74,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كِتَاب (ج: كُتُب)",
+    "leximi": "Kitāb (Kutub)",
+    "shqip": "Libër (Libra)",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 75,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "دَفْتَر (ج: دَفَاتِر)",
+    "leximi": "Daftar (Dafātir)",
+    "shqip": "Fletore",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 76,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "وَرَقَة (ج: أَوْرَاق)",
+    "leximi": "Waraqah (Awrāq)",
+    "shqip": "Fletë / Gjethe",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 77,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "قَلَم / قَلَمُ رَصَاص (ج: أَقْلَام)",
+    "leximi": "Qalam / Qalam rasās (Aqlām)",
+    "shqip": "Stilolaps / Laps",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 78,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "حَاسُوب (ج: حَوَاسِيب)",
+    "leximi": "Hāsūb (Hawāsīb)",
+    "shqip": "Kompjuter",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 79,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مِمْحَاة (ج: مِمْحَايَات)",
+    "leximi": "Mimhāh (Mimhāyāt)",
+    "shqip": "Gomë / Fshirëse",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 80,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مِسْطَرَة (ج: مَسَاطِر)",
+    "leximi": "Mistarah (Masātir)",
+    "shqip": "Vizore",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 81,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "لَا أَعْرِفُ",
+    "leximi": "Lā a'rifu",
+    "shqip": "Nuk e di",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 82,
+    "ligjerata": "006 Ligjërata 6",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "عَاقِل / غَيْرُ الْعَاقِل",
+    "leximi": "Āqil / Ghayr al-'āqil",
+    "shqip": "Me mendje (njerëz) / Jo me mendje (sende)",
+    "kategoria": "Gramatikë"
+  },
+  {
+    "id": 83,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "أُرِيدُ أَنْ أُعَرِّفَكُمْ بِـ...",
+    "leximi": "Urīdu an u'arrifakum bi-...",
+    "shqip": "Dua t'ju njoftoj me...",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 84,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "لِمَنْ هَذَا / هَذِهِ...؟",
+    "leximi": "Liman hādhā / hādhihi...?",
+    "shqip": "E kujt është ky / kjo...?",
+    "kategoria": "Pyetje"
+  },
+  {
+    "id": 85,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَاذَا مَعَكَ؟",
+    "leximi": "Mādhā ma'aka(i)?",
+    "shqip": "Çfarë ke me vete?",
+    "kategoria": "Pyetje"
+  },
+  {
+    "id": 86,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "فُلُوس",
+    "leximi": "Fulūs",
+    "shqip": "Para",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 87,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "جَوَّال / هَاتِف",
+    "leximi": "Jawwāl / Hātif",
+    "shqip": "Telefon celular",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 88,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "زَمِيل (ج: زُمَلَاء)",
+    "leximi": "Zamīl (Zumalā')",
+    "shqip": "Koleg / Shok klase apo pune",
+    "kategoria": "Njerëz"
+  },
+  {
+    "id": 89,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "رَفِيق / صَاحِب / خَلِيل",
+    "leximi": "Rafīq / Sāhib / Khalīl",
+    "shqip": "Shoqërues / Mik i afërt / Shok i ngushtë",
+    "kategoria": "Njerëz"
+  },
+  {
+    "id": 90,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "جَاهِز",
+    "leximi": "Jāhiz",
+    "shqip": "Gati",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 91,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مُفِيدٌ جِدّاً",
+    "leximi": "Mufīd jiddan",
+    "shqip": "Shumë i dobishëm",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 92,
+    "ligjerata": "007 Ligjërata 7",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "هُنَاكَ أَشْيَاءُ أُخْرَى",
+    "leximi": "Hunāka ashyā' ukhrā",
+    "shqip": "Ka edhe gjëra të tjera",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 93,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "اِفْتَحْ / أَغْلِقْ",
+    "leximi": "Iftah / Aghliq",
+    "shqip": "Hap / Mbyll",
+    "kategoria": "Folje urdhërore"
+  },
+  {
+    "id": 94,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "قِفْ / اِجْلِسْ",
+    "leximi": "Qif / Ijlis",
+    "shqip": "Ngrihu (ndalu) / Ulu",
+    "kategoria": "Folje urdhërore"
+  },
+  {
+    "id": 95,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "اِسْتَمِعْ / كَرِّرْ",
+    "leximi": "Istami' / Karrir",
+    "shqip": "Dëgjo / Përsërit",
+    "kategoria": "Folje urdhërore"
+  },
+  {
+    "id": 96,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "اِقْرَأْ / اُكْتُبْ",
+    "leximi": "Iqra' / Uktub",
+    "shqip": "Lexo / Shkruaj",
+    "kategoria": "Folje urdhërore"
+  },
+  {
+    "id": 97,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "تَحَدَّثْ / اُنْظُرْ",
+    "leximi": "Tahaddath / Unzur",
+    "shqip": "Fol / Shiko",
+    "kategoria": "Folje urdhërore"
+  },
+  {
+    "id": 98,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَدْرَسَة / جَامِعَة",
+    "leximi": "Madrasah / Jāmi'ah",
+    "shqip": "Shkollë / Universitet",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 99,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَعْهَدُ اللُّغَات",
+    "leximi": "Ma'had al-lughāt",
+    "shqip": "Instituti i gjuhëve",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 100,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُلِّيَّةُ الطِّبّ",
+    "leximi": "Kulliyyat at-tibb",
+    "shqip": "Fakulteti i Mjekësisë",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 101,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُلِّيَّةُ الْهَنْدَسَة",
+    "leximi": "Kulliyyat al-handasah",
+    "shqip": "Fakulteti i Inxhinierisë",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 102,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُلِّيَّةُ الْحُقُوق",
+    "leximi": "Kulliyyat al-huqūq",
+    "shqip": "Fakulteti Juridik",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 103,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُلِّيَّةُ الشَّرِيعَة",
+    "leximi": "Kulliyyat ash-sharī'ah",
+    "shqip": "Fakulteti i Sheriatit",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 104,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُلِّيَّةُ التِّجَارَة",
+    "leximi": "Kulliyyat at-tijārah",
+    "shqip": "Fakulteti i Tregtisë / Biznesit",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 105,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "التَّارِيخ",
+    "leximi": "At-tārīkh",
+    "shqip": "Historia",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 106,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "خَرِيطَة",
+    "leximi": "Kharītah",
+    "shqip": "Hartë",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 107,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "نَافِذَة / بَاب",
+    "leximi": "Nāfidhah / Bāb",
+    "shqip": "Dritare / Derë",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 108,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "جَامِع",
+    "leximi": "Jāmi'",
+    "shqip": "Xhami",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 109,
+    "ligjerata": "008 Ligjërata 8",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "الْأَوَّل / الْأُولَى",
+    "leximi": "Al-awwal / Al-ūlā",
+    "shqip": "I pari / E para",
+    "kategoria": "Numër rreshtor"
+  },
+  {
+    "id": 110,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "دَرَسَ / يَدْرُسُ",
+    "leximi": "Darasa / Yadrusu",
+    "shqip": "Studion",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 111,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "لِمَاذَا تَدْرُسُ الْعَرَبِيَّةَ؟",
+    "leximi": "Limādhā tadrusu al-'arabiyyah?",
+    "shqip": "Pse e studion arabishten?",
+    "kategoria": "Pyetje"
+  },
+  {
+    "id": 112,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "الْمَدْرَسَةُ الْإِعْدَادِيَّة",
+    "leximi": "Al-madrasah al-i'dādiyyah",
+    "shqip": "Shkolla e mesme e ulët (kl. 7-9)",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 113,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "الطِّبُّ الْبَيْطَرِيّ",
+    "leximi": "At-tibb al-baytarī",
+    "shqip": "Mjekësia veterinare",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 114,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "كُلِّيَّةُ الِاقْتِصَاد / اللُّغَات",
+    "leximi": "Kulliyyat al-iqtisād / al-lughāt",
+    "shqip": "Fakulteti Ekonomik / i Gjuhëve",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 115,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "الْمُسْتَوَى الْأَوَّل",
+    "leximi": "Al-mustawā al-awwal",
+    "shqip": "Niveli i parë",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 116,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "السَّنَةُ الْأَخِيرَة",
+    "leximi": "As-sanah al-akhīrah",
+    "shqip": "Viti i fundit",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 117,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "بِطَاقَةُ الطَّالِب",
+    "leximi": "Bitāqat at-tālib",
+    "shqip": "Kartela e studentit",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 118,
+    "ligjerata": "009 Ligjërata 9",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "أَعِيشُ مَعَ عَائِلَتِي",
+    "leximi": "A'īshu ma'a 'ā'ilatī",
+    "shqip": "Jetoj me familjen time",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 119,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "تَعْبِيرَاتٌ وَأَفْعَالٌ صَفِّيَّة",
+    "leximi": "Ta'bīrāt wa af'āl saffiyyah",
+    "shqip": "Shprehje dhe veprime të klasës",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 120,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "نَصّ",
+    "leximi": "Nass",
+    "shqip": "Tekst",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 121,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "جَدْوَل",
+    "leximi": "Jadwal",
+    "shqip": "Tabelë",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 122,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "صَفْحَة",
+    "leximi": "Safhah",
+    "shqip": "Faqe",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 123,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "بِكُلِّ سُرُور",
+    "leximi": "Bi-kulli surūr",
+    "shqip": "Me shumë kënaqësi",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 124,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "بِالتَّأْكِيد / طَبْعاً",
+    "leximi": "Bit-ta'kīd / Tab'an",
+    "shqip": "Patjetër / Sigurisht",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 125,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "لَوْ سَمَحْتَ",
+    "leximi": "Law samahta",
+    "shqip": "Të lutem",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 126,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "عَفْواً / سَامِحْنِي",
+    "leximi": "Afwan / Sāmihnī",
+    "shqip": "Më fal / Kërkoj falje",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 127,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "غِيَاب / غَائِب / حَاضِر",
+    "leximi": "Ghiyāb / Ghā'ib / Hādir",
+    "shqip": "Mungesë / Mungues / Prezent",
+    "kategoria": "Klasa"
+  },
+  {
+    "id": 128,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "أَخْرُجُ / أَدْخُلُ",
+    "leximi": "Akhruju / Adkhulu",
+    "shqip": "Dal / Hyj",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 129,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَرِيض / مَزْكُوم",
+    "leximi": "Marīd / Mazkūm",
+    "shqip": "I sëmurë / Me grip",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 130,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "حَقّاً",
+    "leximi": "Haqqan",
+    "shqip": "Vërtet",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 131,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "بَصَل",
+    "leximi": "Basal",
+    "shqip": "Qepë",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 132,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَا فَهِمْتُ",
+    "leximi": "Mā fahimtu",
+    "shqip": "Nuk kuptova",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 133,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "لَا أَعْرِفُ بِالضَّبْط",
+    "leximi": "Lā a'rifu bid-dabt",
+    "shqip": "Nuk e di saktësisht",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 134,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "عِنْدِي سُؤَال",
+    "leximi": "Indī su'āl",
+    "shqip": "Kam një pyetje",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 135,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "مَا مَعْنَى...؟",
+    "leximi": "Mā ma'nā...?",
+    "shqip": "Çfarë kuptimi ka...?",
+    "kategoria": "Pyetje"
+  },
+  {
+    "id": 136,
+    "ligjerata": "010 Ligjërata 10",
+    "njesia": "Njësia 2: الدراسة",
+    "arabisht": "اِنْتَبِهْ لَوْ سَمَحْتَ",
+    "leximi": "Intabih law samahta",
+    "shqip": "Kushto vëmendje të lutem",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 137,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أُسْرَة (ج: أُسَر)",
+    "leximi": "Usrah (Usar)",
+    "shqip": "Familje",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 138,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "فَرْد (ج: أَفْرَاد)",
+    "leximi": "Fard (Afrād)",
+    "shqip": "Anëtar i familjes",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 139,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أَب / وَالِد",
+    "leximi": "Ab / Wālid",
+    "shqip": "Baba",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 140,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أُمّ / وَالِدَة",
+    "leximi": "Umm / Wālidah",
+    "shqip": "Nënë",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 141,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أَخ (ج: إِخْوَة)",
+    "leximi": "Akh (Ikhwah)",
+    "shqip": "Vëlla (Vëllezër)",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 142,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أُخْت (ج: أَخَوَات)",
+    "leximi": "Ukht (Akhawāt)",
+    "shqip": "Motër (Motra)",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 143,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "اِبْن (ج: أَبْنَاء)",
+    "leximi": "Ibn (Abnā')",
+    "shqip": "Djalë (Djem)",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 144,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "بِنْت / اِبْنَة (ج: بَنَات)",
+    "leximi": "Bint / Ibnah (Banāt)",
+    "shqip": "Vajzë (Vajza)",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 145,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "زَوْج / زَوْجَة",
+    "leximi": "Zawj / Zawjah",
+    "shqip": "Bashkëshort / Bashkëshorte",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 146,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أَعْزَب / عَزْبَاء",
+    "leximi": "A'zab / 'Azbā'",
+    "shqip": "Beqar / Beqare",
+    "kategoria": "Statusi social"
+  },
+  {
+    "id": 147,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "خَاطِب / مَخْطُوبَة",
+    "leximi": "Khātib / Makhtūbah",
+    "shqip": "I fejuar / E fejuar",
+    "kategoria": "Statusi social"
+  },
+  {
+    "id": 148,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مُتَزَوِّج / مُتَزَوِّجَة",
+    "leximi": "Mutazawwij / Mutazawwijah",
+    "shqip": "I martuar / E martuar",
+    "kategoria": "Statusi social"
+  },
+  {
+    "id": 149,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مُطَلَّق / مُطَلَّقَة",
+    "leximi": "Mutallaq / Mutallaqah",
+    "shqip": "I shkurorëzuar / E shkurorëzuar",
+    "kategoria": "Statusi social"
+  },
+  {
+    "id": 150,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مُتَقَاعِد / مُتَقَاعِدَة",
+    "leximi": "Mutaqā'id / Mutaqā'idah",
+    "shqip": "Pensionist / Pensioniste",
+    "kategoria": "Statusi social"
+  },
+  {
+    "id": 151,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "رَبَّةُ مَنْزِل",
+    "leximi": "Rabbat manzil",
+    "shqip": "Shtëpiake / Zonjë shtëpie",
+    "kategoria": "Statusi social"
+  },
+  {
+    "id": 152,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الْأَكْبَر / الْكُبْرَى",
+    "leximi": "Al-akbar / Al-kubrā",
+    "shqip": "Më i madhi / Më e madhja",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 153,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الْأَوْسَط / الْوُسْطَى",
+    "leximi": "Al-awsat / Al-wustā",
+    "shqip": "I mesmi / E mesmja",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 154,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الْأَصْغَر / الصُّغْرَى",
+    "leximi": "Al-asghar / Al-sughrā",
+    "shqip": "Më i vogli / Më e vogla",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 155,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الْحَالَةُ الِاجْتِمَاعِيَّة",
+    "leximi": "Al-hālah al-ijtimā'iyyah",
+    "shqip": "Gjendja civile / Statusi social",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 156,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "سَيِّد / سَيِّدَة / آنِسَة",
+    "leximi": "Sayyid / Sayyidah / Ānisah",
+    "shqip": "Zotëri / Zonjë / Zonjushë",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 157,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "تَشَرَّفْتُ بِمَعْرِفَتِكَ",
+    "leximi": "Tasharraftu bi-ma'rifatika",
+    "shqip": "Jam i nderuar që të njoha",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 158,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "كَمْ عُمْرُكَ؟",
+    "leximi": "Kam 'umruka(i)?",
+    "shqip": "Sa vjeç je?",
+    "kategoria": "Pyetje"
+  },
+  {
+    "id": 159,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "حَفِظَهُمُ اللَّه",
+    "leximi": "Hafizahum Allāh",
+    "shqip": "Allahu i ruajt",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 160,
+    "ligjerata": "011 Ligjërata 11",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "جَزَاكَ اللَّهُ خَيْراً — وَإِيَّاكَ",
+    "leximi": "Jazāk Allāhu khayran — Wa iyyāka",
+    "shqip": "Allahu të shpërbleftë — Edhe ty",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 161,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أَمَامَ / خَلْفَ",
+    "leximi": "Amāma / Khalfa",
+    "shqip": "Para / Prapa",
+    "kategoria": "Ndajfolje"
+  },
+  {
+    "id": 162,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "صُنْدُوق",
+    "leximi": "Sundūq",
+    "shqip": "Kuti",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 163,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "فَاصِلَة",
+    "leximi": "Fāsilah",
+    "shqip": "Presje",
+    "kategoria": "Libri"
+  },
+  {
+    "id": 164,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "طِفْل (مثنى: طِفْلَانِ)",
+    "leximi": "Tifl (Tiflān)",
+    "shqip": "Fëmijë (Dy fëmijë)",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 165,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الْمَدْرَسَةُ الثَّانَوِيَّة",
+    "leximi": "Al-madrasah ath-thānawiyyah",
+    "shqip": "Shkolla e mesme e lartë",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 166,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مُنْذُ",
+    "leximi": "Mundhu",
+    "shqip": "Prej (kohësh)",
+    "kategoria": "Parafjalë"
+  },
+  {
+    "id": 167,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "تَزَوَّجَتْ",
+    "leximi": "Tazawwajat",
+    "shqip": "U martua (ajo)",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 168,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "لَسْتُ",
+    "leximi": "Lastu",
+    "shqip": "Unë nuk jam",
+    "kategoria": "Mohim"
+  },
+  {
+    "id": 169,
+    "ligjerata": "012 Ligjërata 12",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "تَتَكَوَّنُ أُسْرَتُهَا مِنْ...",
+    "leximi": "Tatakawwanu usratuhā min...",
+    "shqip": "Familja e saj përbëhet nga...",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 170,
+    "ligjerata": "013 Ligjërata 13",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "شَجَرَةُ الْأُسْرَة",
+    "leximi": "Shajarat al-usrah",
+    "shqip": "Trungu familjar",
+    "kategoria": "Familja"
+  },
+  {
+    "id": 171,
+    "ligjerata": "013 Ligjërata 13",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "اُرْسُمْ / اِبْحَثْ / اِجْمَعْ",
+    "leximi": "Ursum / Ibhath / Ijma'",
+    "shqip": "Vizato / Hulumto / Grumbullo",
+    "kategoria": "Folje urdhërore"
+  },
+  {
+    "id": 172,
+    "ligjerata": "013 Ligjërata 13",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مُحَاسِبٌ فِي شَرِكَةِ تَأْمِين",
+    "leximi": "Muhāsib fī sharikat ta'mīn",
+    "shqip": "Kontabilist në kompani sigurimesh",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 173,
+    "ligjerata": "013 Ligjërata 13",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "إِلَى حَدٍّ مَا",
+    "leximi": "Ilā haddin mā",
+    "shqip": "Deri diku",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 174,
+    "ligjerata": "013 Ligjërata 13",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "بِمُرُورِ الْوَقْت",
+    "leximi": "Bi-murūr al-waqt",
+    "shqip": "Me kalimin e kohës",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 175,
+    "ligjerata": "013 Ligjërata 13",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الَّذِي / الَّتِي / الَّذِينَ / اللَّاتِي",
+    "leximi": "Alladhī / Allatī / Alladhīna / Allātī",
+    "shqip": "I cili / E cila / Të cilët / Të cilat",
+    "kategoria": "Gramatikë"
+  },
+  {
+    "id": 176,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "قَرِيب (ج: أَقَارِب)",
+    "leximi": "Qarīb (Aqārib)",
+    "shqip": "I afërm (Të afërm / Akraba)",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 177,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "جَدّ / جَدَّة (ج: أَجْدَاد)",
+    "leximi": "Jadd / Jaddah (Ajdād)",
+    "shqip": "Gjysh / Gjyshe",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 178,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "حَفِيد / حَفِيدَة (ج: أَحْفَاد)",
+    "leximi": "Hafīd / Hafīdah (Ahfād)",
+    "shqip": "Nip / Mbesë (fëmijë i fëmijës)",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 179,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "عَمّ / عَمَّة (ج: أَعْمَام / عَمَّات)",
+    "leximi": "Amm / 'Ammah (A'mām / 'Ammāt)",
+    "shqip": "Xhaxha / Hallë",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 180,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "خَال / خَالَة (ج: أَخْوَال / خَالَات)",
+    "leximi": "Khāl / Khālah (Akhwāl / Khālāt)",
+    "shqip": "Dajë / Teze",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 181,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "أَرْمَل / أَرْمَلَة (ج: أَرَامِل)",
+    "leximi": "Armal / Armalah (Arāmil)",
+    "shqip": "I ve / E ve",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 182,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "تَوْأَم (ج: تَوَائِم)",
+    "leximi": "Taw'am (Tawā'im)",
+    "shqip": "Binjakë",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 183,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "ذِكْرَيَاتٌ فِي صُوَر",
+    "leximi": "Dhikrayāt fī suwar",
+    "shqip": "Kujtime në fotografi",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 184,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "رَائِعَة",
+    "leximi": "Rā'i'ah",
+    "shqip": "E mrekullueshme / Fantastike",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 185,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "رَجُلُ إِطْفَاء",
+    "leximi": "Rajul itfā'",
+    "shqip": "Zjarrfikës",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 186,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "نَجَّار",
+    "leximi": "Najjār",
+    "shqip": "Zdrukthëtar",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 187,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "سَائِقُ سَيَّارَةِ أُجْرَة",
+    "leximi": "Sā'iq sayyārat ujrah",
+    "shqip": "Taksist (shofer taksie)",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 188,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مُعَلِّمَةُ فِيزْيَاء",
+    "leximi": "Mu'allimat fīziyā'",
+    "shqip": "Mësuese e fizikës",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 189,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "السَّكَنُ الْجَامِعِيّ",
+    "leximi": "As-sakan al-jāmi'ī",
+    "shqip": "Konvikti universitar",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 190,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "كُلِّيَّةُ الْآدَاب",
+    "leximi": "Kulliyyat al-ādāb",
+    "shqip": "Fakulteti i Letërsisë / Filologjisë",
+    "kategoria": "Studim"
+  },
+  {
+    "id": 191,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مَعَكَ حَقّ",
+    "leximi": "Ma'aka haqq",
+    "shqip": "Ke të drejtë",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 192,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "حَمَاهُ اللَّه / رَحِمَهُ اللَّه",
+    "leximi": "Hamāhu Allāh / Rahimahu Allāh",
+    "shqip": "Allahu e mbrojttë / Allahu e mëshiroftë",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 193,
+    "ligjerata": "014 Ligjërata 14",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مَاتَ / تُوُفِّيَ",
+    "leximi": "Māta / Tuwuffiya",
+    "shqip": "Vdiq / Ndërroi jetë",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 194,
+    "ligjerata": "015 Ligjërata 15",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "لَكِنَّ",
+    "leximi": "Lākinna",
+    "shqip": "Por / Mirëpo",
+    "kategoria": "Lidhëz"
+  },
+  {
+    "id": 195,
+    "ligjerata": "015 Ligjërata 15",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "وَحْدِي",
+    "leximi": "Wahdī",
+    "shqip": "Vetëm (unë vetë)",
+    "kategoria": "Ndajfolje"
+  },
+  {
+    "id": 196,
+    "ligjerata": "015 Ligjërata 15",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "الصِّحَّةُ وَالْعَافِيَة",
+    "leximi": "As-sihhah wal-'āfiyah",
+    "shqip": "Të bëftë mirë! (Shëndet e mirëqenie)",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 197,
+    "ligjerata": "015 Ligjërata 15",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "شَرِكَةُ تَأْمِين",
+    "leximi": "Sharikat ta'mīn",
+    "shqip": "Kompani sigurimesh",
+    "kategoria": "Emër"
+  },
+  {
+    "id": 198,
+    "ligjerata": "015 Ligjërata 15",
+    "njesia": "Njësia 3: الأسرة",
+    "arabisht": "مَعَ مَنْ؟",
+    "leximi": "Ma'a man?",
+    "shqip": "Me kë?",
+    "kategoria": "Pyetje"
+  },
+  {
+    "id": 199,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "اِبْنُ عَمِّي / بِنْتُ عَمِّي",
+    "leximi": "Ibn 'ammī / Bint 'ammī",
+    "shqip": "Djali / Vajza e xhaxhait tim",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 200,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "اِبْنُ خَالِي",
+    "leximi": "Ibn khālī",
+    "shqip": "Djali i dajës tim",
+    "kategoria": "Të afërmit"
+  },
+  {
+    "id": 201,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "بِنَاء",
+    "leximi": "Binā'",
+    "shqip": "Ndërtesë",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 202,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "شَقَّة",
+    "leximi": "Shaqqah",
+    "shqip": "Banesë / Apartament",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 203,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "طَابِق",
+    "leximi": "Tābiq",
+    "shqip": "Kat",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 204,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "غُرْفَةُ الْجُلُوس",
+    "leximi": "Ghurfat al-julūs",
+    "shqip": "Dhoma e ndejës",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 205,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "غُرْفَةُ الضُّيُوف",
+    "leximi": "Ghurfat ad-duyūf",
+    "shqip": "Dhoma e mysafirëve",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 206,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "غُرْفَةُ النَّوْم",
+    "leximi": "Ghurfat an-nawm",
+    "shqip": "Dhoma e gjumit",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 207,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "حَمَّام",
+    "leximi": "Hammām",
+    "shqip": "Banjo",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 208,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مَطْبَخ",
+    "leximi": "Matbakh",
+    "shqip": "Kuzhinë",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 209,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "شُرْفَة",
+    "leximi": "Shurfah",
+    "shqip": "Ballkon",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 210,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "حَدِيقَة",
+    "leximi": "Hadīqah",
+    "shqip": "Kopsht",
+    "kategoria": "Pjesët e shtëpisë"
+  },
+  {
+    "id": 211,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "خِزَانَةُ الْمَلَابِس",
+    "leximi": "Khizānat al-malābis",
+    "shqip": "Dollapi i rrobave",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 212,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "سَجَّادَة",
+    "leximi": "Sajjādah",
+    "shqip": "Tepih / Qilim",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 213,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "سَرِير",
+    "leximi": "Sarīr",
+    "shqip": "Shtrat / Krevat",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 214,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مَكْتَبَة",
+    "leximi": "Maktabah",
+    "shqip": "Raft librash / Bibliotekë",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 215,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مِصْبَاح",
+    "leximi": "Misbāh",
+    "shqip": "Llambë",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 216,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مِرْآة",
+    "leximi": "Mir'āh",
+    "shqip": "Pasqyrë",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 217,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مَوْقِد",
+    "leximi": "Mawqid",
+    "shqip": "Shporet",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 218,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "بَرَّاد / ثَلَّاجَة",
+    "leximi": "Barrād / Thallājah",
+    "shqip": "Frigorifer",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 219,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "أَرِيكَة",
+    "leximi": "Arīkah",
+    "shqip": "Kauç / Kolltuk",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 220,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "غَسَّالَةُ الْمَلَابِس",
+    "leximi": "Ghassālat al-malābis",
+    "shqip": "Lavatriçe",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 221,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "غَسَّالَةُ الْأَطْبَاق / الصُّحُون",
+    "leximi": "Ghassālat al-atbāq / as-suhūn",
+    "shqip": "Enëlarëse",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 222,
+    "ligjerata": "016 Ligjërata 16",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "تِلْفَاز",
+    "leximi": "Tilfāz",
+    "shqip": "Televizor",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 223,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "جَدِيد / قَدِيم",
+    "leximi": "Jadīd / Qadīm",
+    "shqip": "I ri / I vjetër",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 224,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "كَبِير / صَغِير",
+    "leximi": "Kabīr / Saghīr",
+    "shqip": "I madh / I vogël",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 225,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "وَاسِع / ضَيِّق",
+    "leximi": "Wāsi' / Dayyiq",
+    "shqip": "I gjerë / I ngushtë",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 226,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مَفْرُوش / فَارِغ",
+    "leximi": "Mafrūsh / Fārigh",
+    "shqip": "I mobiluar / Bosh (i zbrazët)",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 227,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مُرِيح / مُتْعِب",
+    "leximi": "Murīh / Mut'ib",
+    "shqip": "I rehatshëm / I lodhshëm",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 228,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "قَرِيب / بَعِيد",
+    "leximi": "Qarīb / Ba'īd",
+    "shqip": "Afër / Larg",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 229,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "خَيْرٌ إِنْ شَاءَ اللَّه، مَاذَا حَصَلَ؟",
+    "leximi": "Khayr in shā' Allāh, mādhā hasala?",
+    "shqip": "Për hajr inshallah, çfarë ndodhi?",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 230,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مُبَارَكٌ الْبَيْتُ الْجَدِيد",
+    "leximi": "Mubārak al-bayt al-jadīd",
+    "shqip": "Për hajr shtëpia e re!",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 231,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "بَارَكَ اللَّهُ فِيكَ",
+    "leximi": "Bāraka Allāhu fīk",
+    "shqip": "Allahu të bekoftë! (Faleminderit)",
+    "kategoria": "Shprehje"
+  },
+  {
+    "id": 232,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "يُوجَدُ / لَا يُوجَدُ",
+    "leximi": "Yūjad / Lā yūjad",
+    "shqip": "Gjendet (ka) / Nuk gjendet (nuk ka)",
+    "kategoria": "Folje"
+  },
+  {
+    "id": 233,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مُكَيِّف",
+    "leximi": "Mukayyif",
+    "shqip": "Klimë (kondicioner)",
+    "kategoria": "Orenditë"
+  },
+  {
+    "id": 234,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مُنَاسِب",
+    "leximi": "Munāsib",
+    "shqip": "I përshtatshëm / Tamam",
+    "kategoria": "Mbiemër"
+  },
+  {
+    "id": 235,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "مُهَنْدِسَةٌ مِعْمَارِيَّة",
+    "leximi": "Muhandisah mi'māriyyah",
+    "shqip": "Inxhiniere arkitekte",
+    "kategoria": "Profesion"
+  },
+  {
+    "id": 236,
+    "ligjerata": "017 Ligjërata 17",
+    "njesia": "Njësia 4: البيت",
+    "arabisht": "يَعْنِي",
+    "leximi": "Ya'nī",
+    "shqip": "Domethënë",
+    "kategoria": "Shprehje"
+  }
+]

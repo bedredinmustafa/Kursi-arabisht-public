@@ -1,0 +1,16 @@
+{
+  "name": "kursi-arabisht",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./app",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

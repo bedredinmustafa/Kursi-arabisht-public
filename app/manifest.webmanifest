@@ -1,0 +1,17 @@
+{
+  "name": "Kursi Arabisht — Kartelat",
+  "short_name": "Kursi Arabisht",
+  "description": "Kartela mësimore të ilustruara për mësimin e gjuhës arabe",
+  "lang": "sq",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1824",
+  "theme_color": "#0F1824",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

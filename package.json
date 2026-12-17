@@ -1,0 +1,10 @@
+{
+  "name": "kursi-arabisht-kartelat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kartela mësimore të ilustruara për shqipfolës që mësojnë arabisht",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

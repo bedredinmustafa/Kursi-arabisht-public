@@ -1,0 +1,15 @@
+[build]
+  publish = "app"
+
+# Ridrejtim i përhershëm (301) nga Netlify te Cloudflare Pages (pa shenjën "Powered by Netlify")
+[[redirects]]
+  from = "https://kursi-arabisht.netlify.app/*"
+  to = "https://kursi-arabisht.pages.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "https://kursi-arabisht.pages.dev/:splat"
+  status = 301
+  force = true
